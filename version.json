@@ -2,9 +2,9 @@
   "app": "MUSE STUDIO K",
   "current_version": "1.13.302",
   "latest_version": "1.13.302",
-  "notes": "MUSE STUDIO K V1.13.302 (2026-12-17): Them key online 1 key 1 may. May dau tien kich hoat co mang se gan key vao may do; may khac nhap trung key se bi chan va hien thong bao lien he Zalo ho tro doi may. Giu nguyen du lieu.",
+  "notes": "MUSE STUDIO K V1.13.302 (2026-12-17): Them key online 1 key 1 may, sua co che cap nhat trong app. Giu nguyen du lieu.",
   "update_url": "https://raw.githubusercontent.com/trandangky8866-commits/muse-video-review-updates/main/version.json",
   "updated_at": "2026-12-17",
   "package_url": "https://github.com/trandangky8866-commits/muse-video-review-updates/releases/download/v1.13.302/MUSE-STUDIO-K-V1.13.302-update.zip",
-  "package_sha256": "00eb6f20d2ac3d391135c5b907d713ec1252b24c25872e4cebb09e63f00c75a0"
+  "package_sha256": "66034d5823a6638da71a70de312f277895bfe49d0740da27b7477947f105aa1e"
 }
