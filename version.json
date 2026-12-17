@@ -1,10 +1,10 @@
 {
   "app": "MUSE STUDIO K",
-  "current_version": "1.13.302",
-  "latest_version": "1.13.302",
-  "notes": "MUSE STUDIO K V1.13.302 (2026-12-17): Them key online 1 key 1 may, sua co che cap nhat trong app. Giu nguyen du lieu.",
+  "current_version": "1.13.301",
+  "latest_version": "1.13.301",
+  "notes": "MUSE STUDIO K V1.13.301 (2026-12-17): Them key online 1 key 1 may, sua co che cap nhat trong app. Giu nguyen du lieu.",
   "update_url": "https://raw.githubusercontent.com/trandangky8866-commits/muse-video-review-updates/main/version.json",
   "updated_at": "2026-12-17",
-  "package_url": "https://github.com/trandangky8866-commits/muse-video-review-updates/releases/download/v1.13.302/MUSE-STUDIO-K-V1.13.302-update.zip",
-  "package_sha256": "66034d5823a6638da71a70de312f277895bfe49d0740da27b7477947f105aa1e"
+  "package_url": "https://github.com/trandangky8866-commits/muse-video-review-updates/releases/download/v1.13.301/MUSE-STUDIO-K-V1.13.301-update.zip",
+  "package_sha256": "e9c84b52208160d968c7e9d66836824a7dd49ad70c7e77655f0de4add00b95b7"
 }
